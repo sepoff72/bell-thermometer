@@ -74,3 +74,7 @@ Record one real bell from one marked spot on a cold day and a warm day, and comp
 ## How this was made
 
 The idea, code and text were developed with substantial help from Claude, an AI assistant. They have not been peer reviewed.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
